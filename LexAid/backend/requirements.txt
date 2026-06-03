@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+python-jose[cryptography]
+bcrypt
+python-dotenv
+cerebras-cloud-sdk
+chromadb
+sentence-transformers
+pydantic[email]
+python-multipart
